@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tree-tips.workers.dev/sitemap.xml
+Sitemap: https://tree-tips.treeregist.workers.dev/sitemap.xml

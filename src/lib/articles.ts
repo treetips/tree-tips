@@ -31,7 +31,7 @@ export type Article = {
 /**
  * 公開URLの基準。独自ドメインを接続したらここを書き換える（docs/design/deploy.md）。
  */
-export const SITE_URL = "https://tree-tips.workers.dev";
+export const SITE_URL = "https://tree-tips.treeregist.workers.dev";
 
 export const CATEGORIES: Array<Category> = data.categories;
 export const GROUPS: Array<Group> = data.groups;

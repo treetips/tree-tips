@@ -5,7 +5,7 @@
 - アプリはCloudflare Workers（`tree-tips`）で配信します。
 - デプロイはGitHub Actions（`deploy.yml`）から行います。ローカルから `pnpm run deploy` でも行えます（ビルド後、`cf deploy --prebuilt` を実行します）。
 - 初回だけ `pnpm dlx cf auth login` でCloudflareにログインします。
-- 公開URLの基準として `src/lib/articles.ts` の `SITE_URL`（canonical・OGP・RSS・sitemap用）に `https://tree-tips.workers.dev` を設定しています。独自ドメインを接続したらこの値を書き換え、記事データを再生成し直してください（`tools/migration/convert_legacy.py` の `site_url` も合わせます）。
+- 公開URLの基準として `src/lib/articles.ts` の `SITE_URL`（canonical・OGP・RSS・sitemap用）に `https://tree-tips.treeregist.workers.dev` を設定しています。独自ドメインを接続したらこの値を書き換え、記事データを再生成し直してください（`tools/migration/convert_legacy.py` の `site_url` も合わせます）。
 
 ## GitHub Actions経由のデプロイ
 

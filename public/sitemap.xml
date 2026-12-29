@@ -1,395 +1,395 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://tree-tips.workers.dev/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/affiliate/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/affiliate/</loc>
     <lastmod>2013-02-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/affiliate/amazon/product_advertising_api/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/affiliate/amazon/product_advertising_api/</loc>
     <lastmod>2013-02-02</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/elasticsearch/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/elasticsearch/</loc>
     <lastmod>2013-03-31</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/elasticsearch/api/java/basic/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/elasticsearch/api/java/basic/</loc>
     <lastmod>2013-04-17</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/elasticsearch/config/elasticsearch_yml/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/elasticsearch/config/elasticsearch_yml/</loc>
     <lastmod>2013-03-31</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/elasticsearch/install/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/elasticsearch/install/</loc>
     <lastmod>2013-03-31</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gae/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gae/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gae/cms/list/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gae/cms/list/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gae/deploy/error/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gae/deploy/error/</loc>
     <lastmod>2013-02-03</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gae/install/micolog/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gae/install/micolog/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gradle/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gradle/</loc>
     <lastmod>2013-05-25</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gradle/minify/css/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gradle/minify/css/</loc>
     <lastmod>2013-05-25</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/gradle/minify/js/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/gradle/minify/js/</loc>
     <lastmod>2013-05-25</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/guava/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/guava/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/guava/closeables/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/guava/closeables/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/guava/files/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/guava/files/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/guava/joiner/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/guava/joiner/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/guava/optional/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/guava/optional/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/guava/strings/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/guava/strings/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/executorservice/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/executorservice/</loc>
     <lastmod>2013-10-05</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/geocoding/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/geocoding/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/googleHttpJavaClient/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/googleHttpJavaClient/</loc>
     <lastmod>2014-01-23</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/httpclient4/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/httpclient4/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/jsp/error_to_logger/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/jsp/error_to_logger/</loc>
     <lastmod>2013-07-11</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/java/properties/generator/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/java/properties/generator/</loc>
     <lastmod>2013-10-27</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/apachectl/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/apachectl/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/auto_sudo/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/auto_sudo/</loc>
     <lastmod>2013-09-29</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/dashboard/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/dashboard/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/eclipse/jdk1_7_garbage_characters/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/eclipse/jdk1_7_garbage_characters/</loc>
     <lastmod>2013-05-11</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/memory_saving/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/memory_saving/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/rebuild/contextmenu/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/rebuild/contextmenu/</loc>
     <lastmod>2013-02-06</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/spotlight/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/spotlight/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mac/ssh_auto_login/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mac/ssh_auto_login/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/bash/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/bash/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/deadlock/foreignkey/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/deadlock/foreignkey/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/lock/lockInShareMode/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/lock/lockInShareMode/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/lock/metadata_lock/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/lock/metadata_lock/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/mysqldump/direct_restore/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/mysqldump/direct_restore/</loc>
     <lastmod>2043-07-13</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/mysqldump/online_backup/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/mysqldump/online_backup/</loc>
     <lastmod>2013-03-13</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/performance/backwardsearch/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/performance/backwardsearch/</loc>
     <lastmod>2013-04-17</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/performance/groupbyCount/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/performance/groupbyCount/</loc>
     <lastmod>2013-04-23</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/performance/join/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/performance/join/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/restriction/unique/fieldlength/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/restriction/unique/fieldlength/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/shortsql/bulk_insert/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/shortsql/bulk_insert/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/shortsql/charset/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/shortsql/charset/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/shortsql/create_insert/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/shortsql/create_insert/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/shortsql/groupby_orderby/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/shortsql/groupby_orderby/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/shortsql/join_using/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/shortsql/join_using/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/showprocesslist/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/showprocesslist/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/tool/script/calc_query_cache_ratio/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/tool/script/calc_query_cache_ratio/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/tool/web/calc_query_cache_ratio/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/tool/web/calc_query_cache_ratio/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/transaction_isoration/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/transaction_isoration/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/useful/copyschema/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/useful/copyschema/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/useful/debug_sql/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/useful/debug_sql/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/useful/information_schema/search_column/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/useful/information_schema/search_column/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/useful/nayose/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/useful/nayose/</loc>
     <lastmod>2013-02-11</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/mysql/useful/table_count/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/mysql/useful/table_count/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/profile/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/profile/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/seasar/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/seasar/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/seasar/creator/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/seasar/creator/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/seo/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/seo/</loc>
     <lastmod>2013-02-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/seo/link/rel_prev_next/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/seo/link/rel_prev_next/</loc>
     <lastmod>2013-05-14</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/seo/meta/nofollow_noindex/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/seo/meta/nofollow_noindex/</loc>
     <lastmod>2013-05-14</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/shellscript/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/shellscript/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/shellscript/sendmail/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/shellscript/sendmail/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/shellscript/tomcat/wait_started/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/shellscript/tomcat/wait_started/</loc>
     <lastmod>2013-09-27</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/analyzer/kind/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/analyzer/kind/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/elevation/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/elevation/</loc>
     <lastmod>2013-03-11</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/field/design/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/field/design/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/install/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/install/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/kuromoji/analyzer/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/kuromoji/analyzer/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/kuromoji/get_katakana/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/kuromoji/get_katakana/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/kuromoji/synonym/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/kuromoji/synonym/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/maintenace/dictionary/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/maintenace/dictionary/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/maintenace/dictionary/full_numeric_char</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/maintenace/dictionary/full_numeric_char</loc>
     <lastmod>2013-07-05</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/maintenace/healthcheck/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/maintenace/healthcheck/</loc>
     <lastmod>2013-03-04</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/replication/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/replication/</loc>
     <lastmod>2013-03-26</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solradmin/data/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solradmin/data/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/facet_field/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/facet_field/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/facet_query/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/facet_query/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/indexing/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/indexing/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/random_sort/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/random_sort/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/seasar/injection/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/seasar/injection/</loc>
     <lastmod>2013-03-26</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/solrj/spatial_search/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/solrj/spatial_search/</loc>
     <lastmod>2013-03-12</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/spatialsearch/schemaxml/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/spatialsearch/schemaxml/</loc>
     <lastmod>2013-03-07</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/use/case/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/use/case/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/solr/use/notes/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/solr/use/notes/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/webtool/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/webtool/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/webtool/encode_decode/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/webtool/encode_decode/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/webtool/geocoding/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/webtool/geocoding/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/webtool/get_hatebu_count/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/webtool/get_hatebu_count/</loc>
     <lastmod>2013-11-20</lastmod>
   </url>
   <url>
-    <loc>https://tree-tips.workers.dev/webtool/prot_by_coordinate/</loc>
+    <loc>https://tree-tips.treeregist.workers.dev/webtool/prot_by_coordinate/</loc>
     <lastmod>2013-03-08</lastmod>
   </url>
 </urlset>

@@ -626,7 +626,7 @@ def main() -> int:
         (public_dir / "favicon.ico").write_bytes(favicon.read_bytes())
 
     # sitemap.xml と robots.txt を生成する (ドメインは SITE_URL と合わせる)
-    site_url = "https://tree-tips.workers.dev"
+    site_url = "https://tree-tips.treeregist.workers.dev"
     sitemap_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',

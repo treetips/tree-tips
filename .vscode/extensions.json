@@ -1,0 +1,9 @@
+{
+	"recommendations": [
+		"GitHub.vscode-github-actions",
+		"rvben.rumdl",
+		"oxc.oxc-vscode",
+		"bradlc.vscode-tailwindcss",
+		"cloudflare.workers"
+	]
+}

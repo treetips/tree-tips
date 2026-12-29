@@ -1,0 +1,154 @@
+name: Deploy
+
+# PRでプレビューをデプロイし、mainへのマージ（push）で本番へデプロイする。
+# 認証はリポジトリのSecrets（CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID）を使う。
+# forkからのPRではSecretsが渡らないため、同一リポジトリのブランチからのPRを対象にする。
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  preview:
+    name: Deploy Preview
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: preview
+      url: ${{ steps.deploy.outputs.url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Install tools with mise
+        uses: jdx/mise-action@c37c93293d6b742fc901e1406b8f764f6fb19dac # v2
+        with:
+          cache: true
+
+      - name: Install mise tools
+        run: mise install
+
+      - name: Install dependencies
+        run: mise exec -- pnpm install --frozen-lockfile
+
+      - name: Check Cloudflare secrets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID が未登録です。Settings > Secrets and variables > Actions に登録してください（手順: docs/design/deploy.md）。"
+            exit 1
+          fi
+
+      - name: Build
+        run: mise exec -- pnpm run build
+
+      - name: Deploy preview
+        id: deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          mise exec -- pnpm exec cf previews deploy --prebuilt --preview-name "pr-${{ github.event.pull_request.number }}" 2>&1 | tee cf-output.txt
+          URL="$(grep -oE 'https://[A-Za-z0-9.-]+\.workers\.dev[^[:space:]")]*' cf-output.txt | head -n 1 || true)"
+          if [ -z "$URL" ]; then
+            URL="$(grep -oE 'https://[^[:space:")]+' cf-output.txt | grep -v 'developers\.cloudflare\.com' | head -n 1 || true)"
+          fi
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          if [ -n "$URL" ]; then
+            {
+              echo "### Preview deployment"
+              echo ""
+              echo "$URL"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Comment preview URL on PR
+        if: steps.deploy.outputs.url != ''
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          PREVIEW_URL: ${{ steps.deploy.outputs.url }}
+        with:
+          script: |
+            const url = process.env.PREVIEW_URL;
+            const marker = '<!-- tree-tips-preview -->';
+            const body = `${marker}\n### Preview deployment\n\n${url}`;
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.payload.pull_request.number,
+            });
+            const existing = comments.find((c) => c.body && c.body.includes(marker));
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.payload.pull_request.number,
+                body,
+              });
+            }
+
+  production:
+    name: Deploy Production
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: production
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Install tools with mise
+        uses: jdx/mise-action@c37c93293d6b742fc901e1406b8f764f6fb19dac # v2
+        with:
+          cache: true
+
+      - name: Install mise tools
+        run: mise install
+
+      - name: Install dependencies
+        run: mise exec -- pnpm install --frozen-lockfile
+
+      - name: Check Cloudflare secrets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID が未登録です。Settings > Secrets and variables > Actions に登録してください（手順: docs/design/deploy.md）。"
+            exit 1
+          fi
+
+      - name: Build
+        env:
+          # 本番ビルドでのみGAを有効化する（プレビュー・ローカルでは計測しない）。
+          # 計測IDを設定する場合はここに VITE_GA_MEASUREMENT_ID を指定する。
+          VITE_GA_MEASUREMENT_ID: ""
+        run: mise exec -- pnpm run build
+
+      - name: Deploy production
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: mise exec -- pnpm exec cf deploy --prebuilt

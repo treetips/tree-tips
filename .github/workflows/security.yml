@@ -1,0 +1,73 @@
+name: Security
+
+# 静的解析（Semgrep）と依存・設定スキャン（Trivy）を、PRと main へのpushで実行する。
+# スキルの安全性は skills-security.yml、実行時スキャンは zap.yml でそれぞれ扱う。
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  schedule:
+    # 週次（月曜 06:30 UTC）で再検査する。
+    - cron: "30 6 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: security-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  semgrep:
+    name: Semgrep
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      # ローカル検証済みの版に固定する。
+      - name: Install Semgrep
+        run: pipx install 'semgrep==1.190.0'
+
+      # .opencode / .agents 配下など同梱スキルは .semgrepignore で対象外にする
+      # （スキルの安全性は SkillSpector で別途チェックする）。
+      - name: Run Semgrep
+        run: |
+          semgrep scan \
+            --config p/security-audit \
+            --config p/secrets \
+            --metrics=off \
+            --error \
+            .
+
+  trivy:
+    name: Trivy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      # ファイルシステムスキャンで脆弱性、シークレット、設定ミスを検査する。
+      # 致命度が高いものだけを失敗条件にし、修正不能な脆弱性は除外する。
+      - name: Run Trivy
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          scan-type: fs
+          scanners: vuln,secret,misconfig
+          severity: CRITICAL,HIGH
+          exit-code: "1"
+          ignore-unfixed: true
+          # Semgrepの除外（.semgrepignore）と揃え、同梱スキルはSkillSpectorで検査する。
+          skip-dirs: ".opencode,.agents"
+          # 検証済みの版に固定する。
+          version: v0.77.0

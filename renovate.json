@@ -1,0 +1,38 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"extends": ["config:recommended", ":dependencyDashboard"],
+	"timezone": "Asia/Tokyo",
+	"minimumReleaseAge": "1 day",
+	"enabledManagers": ["mise", "npm", "github-actions"],
+	"platformAutomerge": false,
+	"labels": ["dependencies"],
+	"vulnerabilityAlerts": {
+		"automerge": true,
+		"labels": ["dependencies", "security"]
+	},
+	"packageRules": [
+		{
+			"description": "patch更新はCI通過後に自動マージする",
+			"matchUpdateTypes": ["patch"],
+			"automerge": true
+		},
+		{
+			"description": "mise（Node.js/pnpm）のpatch/minor更新はCI通過後に自動マージする",
+			"matchManagers": ["mise"],
+			"matchUpdateTypes": ["patch", "minor"],
+			"automerge": true
+		},
+		{
+			"description": "GitHub Actionsのpatch/minor/digest更新はCI通過後に自動マージする",
+			"matchManagers": ["github-actions"],
+			"matchUpdateTypes": ["patch", "minor", "digest"],
+			"automerge": true
+		},
+		{
+			"description": "0.x系のminor更新は自動マージしない（破壊的変更の可能性があるため）",
+			"matchCurrentVersion": "/^0\\./",
+			"matchUpdateTypes": ["minor"],
+			"automerge": false
+		}
+	]
+}

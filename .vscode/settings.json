@@ -1,0 +1,37 @@
+{
+	"editor.defaultFormatter": "rvben.rumdl",
+	"[markdown]": {
+		"editor.defaultFormatter": "rvben.rumdl"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"editor.formatOnSave": true,
+	"editor.fontSize": 16,
+	"editor.fontFamily": "PlemolJP",
+	"files.exclude": {
+		"**/.cloudflare": true,
+		"**/.tanstack": true,
+		"**/dist": true,
+		"**/node_modules": true
+	},
+	"files.insertFinalNewline": true,
+	"files.trimTrailingWhitespace": true,
+	"rumdl.enable": true,
+	"search.exclude": {
+		"**/.cloudflare": true,
+		"**/.tanstack": true,
+		"**/dist": true,
+		"**/node_modules": true
+	},
+	"workbench.tree.indent": 20
+}

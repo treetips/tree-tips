@@ -1,0 +1,85 @@
+name: ZAP Baseline
+
+# OWASP ZAP のベースラインスキャンを週次で実行する。
+# 対象はCI内で起動したローカルアプリ（デプロイ済みURLはCloudflareのbot対策で
+# スキャンが遮断される場合があるため）。レポートはArtifactに保存する。
+on:
+  schedule:
+    # 週次（月曜 06:30 UTC）
+    - cron: "30 6 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: zap-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  zap-baseline:
+    name: ZAP Baseline Scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Install tools with mise
+        uses: jdx/mise-action@c37c93293d6b742fc901e1406b8f764f6fb19dac # v2
+        with:
+          cache: true
+
+      - name: Install mise tools
+        run: mise install
+
+      - name: Install dependencies
+        run: mise exec -- pnpm install --frozen-lockfile
+
+      - name: Build
+        run: mise exec -- pnpm run build
+
+      - name: Start preview server
+        run: |
+          mise exec -- pnpm run preview -- --port 3000 --strictPort --host 127.0.0.1 > /tmp/dev-server.log 2>&1 &
+          echo $! > "$RUNNER_TEMP/preview.pid"
+          for i in $(seq 1 30); do
+            if curl -fs http://localhost:3000/ >/dev/null; then
+              break
+            fi
+            sleep 2
+          done
+          if ! curl -fs http://localhost:3000/ >/dev/null; then
+            cat /tmp/dev-server.log
+            exit 1
+          fi
+
+      # zap-baseline.py は既定でFAILアラートがある場合にのみ終了コード1を返す。
+      - name: Run ZAP baseline scan
+        run: |
+          docker run --rm --network host \
+            -v "$PWD:/zap/wrk:rw" \
+            ghcr.io/zaproxy/zaproxy:2.17.1@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c \
+            zap-baseline.py -t http://localhost:3000 \
+            -r zap-report.html -J zap-report.json
+
+      - name: Stop preview server
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/preview.pid" ]; then
+            kill "$(cat "$RUNNER_TEMP/preview.pid")" || true
+          fi
+
+      - name: Upload ZAP report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: zap-report-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 30
+          path: |
+            zap-report.html
+            zap-report.json
+          if-no-files-found: ignore

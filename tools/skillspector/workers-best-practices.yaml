@@ -1,0 +1,50 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.14.0
+rules: []
+fingerprints:
+- hash: sha256:081f058577bd017afd7d40b78e4c0fd57a62b6b9020b510d1b57aa3dd75f8dae
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6f4918a18632c17078789f4efdbd57fbc0860e72abf769b02d07eeb512b06d33
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c06fa0c528eb07e30a9271a03bc8f57776addfffab9c604d34d0c99255c153f5
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:590336949881c7a8bdbff5afc0ca20a9664e4e8fc094113fbd19ace50594cc86
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:be4e81b1c47f79d8f7f4635d09da798ab1845f622b9aceef93daceeffb1b0fbe
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6a6d89c63fae9abb09655f006be2955660f6d10eb8cef689bb3cfb9506d0d483
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:de06fe2505f9a0a0560c996f538ac45499589ce9e0ee41ea70982708a54293c5
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c15467948d7d0fb95ffe1c331be9ae7bb91199b917a1b6bedaf51f9fcb1e8cdc
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:9339ddedaf89b9025b5b4f72624fe1cb7fcfdf73f24e6bd9774be98cc94c6b2e
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f7df7efcf534697ea974f0fd85376e9e90d6139c97b2ed65d5f86cf5ab232866
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:08a6d14109c08d0adb7938eeceeba62222bf3d6ecf7b08b15852e6646f928da4
+  rule_id: E1
+  file: references/runtime-patterns.md
+  reason: Accepted finding (auto-generated baseline)

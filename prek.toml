@@ -1,0 +1,41 @@
+# git hooks 設定（prek: https://prek.j178.dev/）
+
+# commit 時（pre-commit）だけを対象にする。
+default_stages = ["pre-commit"]
+
+[[repos]]
+repo = "local"
+
+# Markdown をフォーマットする。整形で差分が出た場合は commit が中断され、
+# 変更を確認して再ステージするよう促される（prek の formatter 前提の挙動）。
+[[repos.hooks]]
+id = "rumdl-format"
+name = "rumdl format"
+description = "Markdown を rumdl でフォーマットする"
+language = "script"
+entry = "tools/rumdl.sh"
+args = ["fmt"]
+types = ["markdown"]
+
+# ステージ済みの差分に機密情報が含まれないか Betterleaks でチェックする。
+# ステージ差分の検査は Betterleaks v1 の `git --pre-commit --staged` が一括で行う
+# （v1 の公式 pre-commit 連携と同じ形式）。導入は `./setup.sh`（Brewfile 経由）。
+[[repos.hooks]]
+id = "betterleaks"
+name = "Betterleaks"
+description = "ステージ済みの差分に機密情報が含まれないかチェックする"
+language = "script"
+entry = "tools/betterleaks.sh"
+args = ["git", "--pre-commit", "--redact", "--staged", "--verbose"]
+pass_filenames = false
+
+# スキル（.opencode/skills と skills-lock.json）が変更されたcommitのときだけ、
+# SkillSpector で安全性をチェックする（ベースライン外の新規所見があれば失敗）。
+[[repos.hooks]]
+id = "skillspector"
+name = "SkillSpector"
+description = "スキルに新規の所見が無いかチェックする"
+language = "script"
+entry = "scripts/check-skills.sh"
+pass_filenames = false
+files = '^(\.opencode/skills/|skills-lock\.json$|tools/skillspector/|tools/skillspector\.sh$|scripts/check-skills\.sh$)'

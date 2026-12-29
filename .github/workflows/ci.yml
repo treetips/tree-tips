@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Lint, Typecheck, Test & Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      # Node.js LTS と pnpm は mise.toml で管理する（ローカルと合わせる）。
+      - name: Install tools with mise
+        uses: jdx/mise-action@c37c93293d6b742fc901e1406b8f764f6fb19dac # v2
+        with:
+          cache: true
+
+      - name: Install mise tools
+        run: mise install
+
+      - name: Install dependencies
+        run: mise exec -- pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: mise exec -- pnpm lint
+
+      - name: Check formatting
+        run: mise exec -- pnpm exec vp fmt --check .
+
+      - name: Typecheck
+        run: mise exec -- pnpm typecheck
+
+      - name: Test
+        run: mise exec -- pnpm test
+
+      - name: Build
+        run: mise exec -- pnpm run build

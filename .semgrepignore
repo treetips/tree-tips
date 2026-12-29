@@ -1,0 +1,13 @@
+.opencode/
+.agents/
+tools/skillspector/
+node_modules/
+.cloudflare/
+.wrangler/
+.output/
+.nitro/
+.vinxi/
+.tanstack/
+dist/
+dist-ssr/
+build/

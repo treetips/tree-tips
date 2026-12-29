@@ -1,0 +1,51 @@
+{
+	"name": "tree-tips",
+	"private": true,
+	"description": "主にApache Solr・MySQLのtipsを掲載するプログラミング情報サイト",
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"dev": "vp dev --port 3000",
+		"generate-routes": "vp build",
+		"build": "vp build",
+		"build:local": "VP_MINIFY=false vp build",
+		"preview": "vp preview",
+		"format": "vp fmt --write .",
+		"lint": "vp lint",
+		"check": "vp lint && vp fmt --check .",
+		"deploy": "pnpm run build && cf deploy --prebuilt",
+		"typecheck": "tsc --noEmit",
+		"test": "vp test run",
+		"cf-typegen": "cf types",
+		"prepare": "vp config"
+	},
+	"dependencies": {
+		"@cloudflare/kumo": "^2.22.0",
+		"@phosphor-icons/react": "^2.1.10",
+		"@tailwindcss/vite": "^4.1.18",
+		"@tanstack/react-router": "1.172.1",
+		"@tanstack/react-start": "1.170.3",
+		"@tanstack/router-core": "1.173.1",
+		"encoding-japanese": "^2.2.0",
+		"lucide-react": "^1.96.0",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
+		"tailwindcss": "^4.1.18"
+	},
+	"devDependencies": {
+		"@cloudflare/vite-plugin": "^2.2.3",
+		"@tanstack/devtools-vite": "0.8.8",
+		"@tanstack/intent": "^0.5.7",
+		"@tanstack/react-devtools": "0.10.17",
+		"@tanstack/react-router-devtools": "1.167.7",
+		"@types/node": "^22.10.2",
+		"@types/react": "^19.2.0",
+		"@types/react-dom": "^19.2.0",
+		"@vitejs/plugin-react": "^6.0.1",
+		"cf": "^1.4.0",
+		"typescript": "^6.0.2",
+		"vite": "catalog:",
+		"vite-plus": "catalog:"
+	},
+	"packageManager": "pnpm@12.31.0"
+}

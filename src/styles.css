@@ -1,0 +1,242 @@
+@source "../node_modules/@cloudflare/kumo/dist/**/*.{js,jsx,ts,tsx}";
+@import "@cloudflare/kumo/styles/tailwind";
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  font-size: 14px;
+  background-color: var(--color-kumo-base);
+  color: var(--text-color-kumo-default);
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(0 0 0 / 0.4);
+}
+
+/* 旧JSP本文の装飾クラスとタイポグラフィ */
+.article-body {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.article-body > * + * {
+  margin-top: 1em;
+}
+
+.article-body h2,
+.article-body h3,
+.article-body h4,
+.article-body h5,
+.article-body h6 {
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1.6em;
+}
+
+.article-body h2 {
+  font-size: 1.5rem;
+}
+
+.article-body h3 {
+  font-size: 1.3rem;
+}
+
+.article-body h4 {
+  font-size: 1.15rem;
+}
+
+.article-body h5,
+.article-body h6 {
+  font-size: 1rem;
+}
+
+.article-body p {
+  margin-top: 1em;
+}
+
+.article-body ul {
+  list-style: disc;
+  padding-left: 1.5em;
+  margin-top: 1em;
+}
+
+.article-body ol {
+  list-style: decimal;
+  padding-left: 1.5em;
+  margin-top: 1em;
+}
+
+.article-body li + li {
+  margin-top: 0.25em;
+}
+
+.article-body a {
+  color: var(--color-kumo-info, #0369a1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-body pre {
+  background-color: var(--color-kumo-tint);
+  border: 1px solid var(--color-kumo-line);
+  border-radius: 0.5rem;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  margin-top: 1em;
+  overflow-x: auto;
+  padding: 0.75rem 1rem;
+}
+
+.article-body table {
+  border-collapse: collapse;
+  display: block;
+  margin-top: 1em;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.article-body th,
+.article-body td {
+  border: 1px solid var(--color-kumo-line);
+  padding: 0.375rem 0.75rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.article-body img {
+  height: auto;
+  max-width: 100%;
+}
+
+.article-body hr {
+  border: none;
+  border-top: 1px solid var(--color-kumo-line);
+  margin: 1.5em 0;
+}
+
+.article-body .sub_contents {
+  border: 1px solid var(--color-kumo-line);
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+.article-body .well {
+  background-color: var(--color-kumo-tint);
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.article-body .row {
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .article-body .row {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.article-body .feature_red {
+  color: red;
+  font-weight: bold;
+}
+
+.article-body .feature_pink {
+  color: #ff34b3;
+  font-weight: bold;
+}
+
+.article-body .feature_orange {
+  color: #cd661d;
+  font-weight: bold;
+}
+
+.article-body .feature_yellow {
+  color: #8b8b00;
+  font-weight: bold;
+}
+
+.article-body .feature_blue {
+  color: #0000ff;
+  font-weight: bold;
+}
+
+.article-body .feature_green {
+  color: #008b00;
+  font-weight: bold;
+}
+
+.article-body .font_red {
+  color: red;
+}
+
+.article-body .font18,
+.article-body .front18 {
+  font-size: 1.125rem;
+}
+
+.article-body .font20 {
+  font-size: 1.25rem;
+}
+
+.article-body .bg_orange {
+  background-color: #ffe4b5;
+}
+
+.article-body .bg_lightyellow {
+  background-color: #fffacd;
+}
+
+.article-body img.screenshot {
+  border: 1px solid #a9a9a9;
+  width: 100%;
+}
+
+.article-body .badge {
+  background-color: var(--color-kumo-tint);
+  border: 1px solid var(--color-kumo-line);
+  border-radius: 9999px;
+  display: inline-block;
+  font-size: 0.8125rem;
+  margin: 0.125rem;
+  padding: 0.125rem 0.625rem;
+}
+
+.article-body .width_half {
+  width: 50%;
+}
+
+.article-body .center {
+  text-align: center;
+}
+
+.article-body .transparent5 {
+  border-top-color: transparent;
+}
+
+.article-body .label_silver_green,
+.article-body .label_silver_blue {
+  font-weight: bold;
+}

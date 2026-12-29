@@ -1,0 +1,50 @@
+name: Skills Security
+
+# スキルが変更されたときだけ SkillSpector で安全性を検査する。
+# ベースライン（tools/skillspector/*.yaml）外の新規所見があれば失敗する。
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".opencode/skills/**"
+      - "skills-lock.json"
+      - "tools/skillspector/**"
+      - "tools/skillspector.sh"
+      - "scripts/check-skills.sh"
+      - ".github/workflows/skills-security.yml"
+  pull_request:
+    paths:
+      - ".opencode/skills/**"
+      - "skills-lock.json"
+      - "tools/skillspector/**"
+      - "tools/skillspector.sh"
+      - "scripts/check-skills.sh"
+      - ".github/workflows/skills-security.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: skills-security-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  skillspector:
+    name: SkillSpector Scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      # ローカルで検証済みの版（Brewfileのskillspectorと同一版）に固定する。
+      - name: Install SkillSpector
+        run: pipx install 'skillspector==2.14.0'
+
+      - name: Scan skills
+        run: scripts/check-skills.sh

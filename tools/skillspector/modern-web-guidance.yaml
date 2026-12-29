@@ -1,0 +1,854 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.14.0
+rules: []
+fingerprints:
+- hash: sha256:e9e5d83c63b3d41b0aa8e30ac34740bae26c479a691f4585c2e6e4c01e197ffe
+  rule_id: AE4
+  file: guides/js/sort-high-precision-timestamps.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8794ab2e5456c61e274bf900d970af484af627d95f7ad971f05110ab9eae749e
+  rule_id: RP1
+  file: SKILL.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c24a125142bb00a5c5212e08e8f777333cbb59212d1db66e92a261dc03ca3fc5
+  rule_id: RP1
+  file: SKILL.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6a1f4123131d580bb9e75cdffe5854db57ca73143e5c2e5686ea737258b8648b
+  rule_id: RP1
+  file: SKILL.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e7880f752a793c6b8575bc838d95ff6fca1ffabc14f92374f724490509437c52
+  rule_id: RP1
+  file: SKILL.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:7969f9998df7d3ac911337d467946857a639cad2a8ebf80d5b9df51a89be2908
+  rule_id: RP1
+  file: SKILL.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:253a7d16300aa9a8b7a6ec113f1a49b0b1b4f2fb36b5d7e66fc41c48db17060b
+  rule_id: RP1
+  file: guides/accessibility/accessibility.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:98e903524bc59516254a31adb9fe09c0d279e8057d03725e1a6db259303275dc
+  rule_id: RP1
+  file: guides/accessibility/accessibility.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:0ff51164a493959af127695b560aeed3e3ff9f2940f67bb261cf75ce09cb4b8c
+  rule_id: RP1
+  file: guides/accessibility/accessibility.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:0151b29b7b677514b6812f19d8f67f666338aba0cfc9280ec973735cb8ecce48
+  rule_id: RP1
+  file: guides/accessibility/accessibility.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:9b34424296770075c90d269d71797991b6fc00f8e124e87ce66aa23dede0e50e
+  rule_id: RP1
+  file: guides/accessibility/respect-os-text-scale.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f96069ef47ed83549f423374114d0cafa3377812125a7ffc91b936ca1d8dfde9
+  rule_id: RP1
+  file: guides/built-in-ai/language-model.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c69c64f7904083df7616a54d0cd4a4034be8654e875663b077fd793dbc6eb600
+  rule_id: RP1
+  file: guides/built-in-ai/prompt-api.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ec3d8e8813aeb2ab715185378f465a0b2fd769a7aabe49ab9d1c5f8384c9532a
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8875ef6d60e85feec92922f228c9e320236b8b1353fff5d10b3e5d6f1218523a
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:1e7c3a2b9d021fa1d12ca6827265432f5b056eee02cccc773dee2c3facea72a0
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f0aedccb6e302b2fece1abcd532b232b7592dd3207ebd70061f4fd8890c16e79
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4de69d63f4a425fe37b377298a64dbb799cd1ba1d1b874ee6b4d5e74b3127e1e
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:66c427298bc809515495987e25278eb5287bb655afc71cc2a74f66955b7ac325
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:497dbb7c2aef043453533ce772acc66048f70c3e53a3896284862b7be662793a
+  rule_id: RP1
+  file: guides/css/css-layout.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:78eacb8cd26360a245d3793d388667e6893ba51660375d0671461626755233ca
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:65e37170d85c0c6da4189939a822adacd3d3ecfd0ddfdcaaab7b54530b907a33
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:5180e036fabc009148c00a55bbfb6a6b178d7817412ef91a52f29879c14a894d
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:af85dc5dbe4a1cf66932b87ef1eabc614a75c9f10c9e33c79f4f3e957ee5e56d
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:858d4efc46f2afe74122b63d9dffd7a1c0d238a5815ee4edd930f0e907f20268
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6f8bd2bbd7d4952dfc36cefa6128870a383ffe620df391cf6007bb510645d871
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c1432e9ce2a07dbd5fd5948f66d4bbf49ee62265fb3adbbf9a21072ce1ac353e
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b8f59152a89d7cfc904d985fb4bde8f9280a3d1e9b9e3c1b415d82acb51f40cc
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:476da9a34f1afafd73de77a10376f96eaf4b94df299b0f1aa5d3872f7f74e6ce
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b6d4d3b31a67ce90b6605fe5ea86bb87381e06c7badb494a489cbcb553730f7c
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e1bdcd774dd3c808808b92c79d18b37e37807e730753d324ea517891325c9464
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f0205fa8709293abbc24c04eef35d7447ac10971781dea1a60be7937f1551b4c
+  rule_id: RP1
+  file: guides/css/css.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e0ecee39238e925f07e4e676adf645210e74c40915321490aeaa3a1bbda75565
+  rule_id: RP1
+  file: guides/css/responsive-design.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ef1651aa311c2f78e81dce3fc785e64bffc9d1576629b545300e2daf118d21ba
+  rule_id: RP1
+  file: guides/css/responsive-design.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:011ce82f436a6402d109c334176ab4eafa7059aa1c37e854e80396f6a773fb66
+  rule_id: RP1
+  file: guides/css/responsive-design.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b4882d678415582a0b95568fd725b3e1d71b431f8ab46e2ca7280382f912ceb2
+  rule_id: RP1
+  file: guides/css/style-parent-with-has.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ce0d2baeca69b572cbc0f66a000223dc8a5362b62c152da49c2c2a144536b639
+  rule_id: RP1
+  file: guides/css/usage-aware-component-variations.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:abc1c70b010c0849914c2c7637d8c77f1147543b5be4b19c87880a6ca70f3c8c
+  rule_id: RP1
+  file: guides/forms/forms.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:2b5afc11070236d40b1b448e52db33dcd54427fcf2aa6e49c1e27b09812d2bac
+  rule_id: RP1
+  file: guides/forms/forms.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:dffdc79290ab4e027fcd42bf4a4dfe3df8a38ac16c687eb584791c8c25943308
+  rule_id: RP1
+  file: guides/forms/rating.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:5d362999e4a17b173af25c676d460ee0b3e2c9c4b7dc90e89be49534a47169f6
+  rule_id: RP1
+  file: guides/forms/rating.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8e36575b41da5c5f6e72fa54fd847ab72f6c979dc591cf80380cd461415488db
+  rule_id: RP1
+  file: guides/forms/slider.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:315ba9b73c413cebdc7290a0eb3ffecd9348e8fe9967ecee3bde16d1a0d47a68
+  rule_id: RP1
+  file: guides/forms/slider.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:9e1a232a6a840b05d3a860bc768780a020f83ea8f676c3559d8356e8c86aef73
+  rule_id: RP1
+  file: guides/forms/sms-otp-form.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:212cf6bcf62b5657fb0bf64d154040bd01053b7db9b412c58c414a585440991a
+  rule_id: RP1
+  file: guides/forms/switch.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ffaf64b14d66a016c03acfd560ed9c8335b97f07246b8fc17f0031d182ec6ff8
+  rule_id: RP1
+  file: guides/forms/switch.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:a14deb9b0080f711942c806a85042f4e47ca35ecbfcb6fe151443824bda5b814
+  rule_id: RP1
+  file: guides/html/custom-elements.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:86c24cb6958ac242a304d5e4bf2cbe72e66c55980a462cc4d9df89d09408d05f
+  rule_id: RP1
+  file: guides/html/custom-elements.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:34d1b4b6a74f1d4af206fe63779d4df4bca164fd34912135e6f888422f1dbbfb
+  rule_id: RP1
+  file: guides/html/html.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d82811f32679343fd94ee11a84355f0dc7824f9890eda13e50c5120478f04584
+  rule_id: RP1
+  file: guides/html/html.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:3d19b929b5a88be339f5460c3e77854dc708f569dd618882d72d66883d6848a0
+  rule_id: RP1
+  file: guides/html/shadow-dom.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4fbe0cb60ec8bc6fd05ee213f117d9b7503b523a1552ee218936909922d6c755
+  rule_id: RP1
+  file: guides/html/styling-web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:9fce9dfc59dabe7a8125dde0fe6816702df0c30a4f0a21fb4ad96f667e40b88d
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:29c54ef153cf7bca1fc47aab05cdd08fc6f4b935810a1e19163576c2b749254d
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4139aba35c363bce5bb071f8f8ad3ff696955374f9acc8844fe775dc9e2e482c
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:cabd8b00a182410401f07e782fb33eef00326c15747f801989d7697ccfde2c1b
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:7740a417e10090946ff39fa8972e16fa8ac8f22dd32b83f67cf121917c59288b
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c078904ebfbd2449b22e0413f34e1bf6cd7870779d5e53c1858355ab0ba9eccc
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:5e71a800203ddbf7477527767b4500850185c720a025459ae6a0d30d3bc30af3
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:3c406e81ab74ff53dc50a99b4aba2f5dbbc3dbfba15e096eb5b949cd0d51a59c
+  rule_id: RP1
+  file: guides/html/web-components.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b8876e15743d181baf5bdeda9c235cadeb6fbf94718879d4afd68d1153c7bef7
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:cb2400f57feabe636a627759d6b3e3e2b7ea7d8b9d322c5723264a8fa3071c01
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:292eda18eb0a61f39c7b7a95e63cde445e63cda5040f02642aa3ef53d9c13b55
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:3d68c400e7957950f26c3f6c105124d41307620d069ea468496888355dccdc89
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:22e771cf072cec0728fb13cdf39dd1778d74ba8ccfa054872e85cb18e64ee8b9
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:204d64865beadab49387073b63b406bf30af648ea9c799fa08507cbcbd9e0055
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:093e21faae2e2ea11267a54e4b633d5883fc9a1244c346a34036298e3943aad3
+  rule_id: RP1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4ec59c738043cf516571a6fd88343f75bcc0620f00c17829188fcea87874b53d
+  rule_id: RP1
+  file: guides/performance/break-up-long-tasks.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:37fe2a3fdacf53f2e8e20094ebbc456e96a20bd8b6875d13a6a8c41c8b8a77ce
+  rule_id: RP1
+  file: guides/performance/custom-ml-model-inference.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:db393769d45a7639652b50fbc2af41ededfe3b3a86f3ecec2dce05bb56fc94b4
+  rule_id: RP1
+  file: guides/performance/data-parallel-computation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:5c56daa9e01f64c19723f85a5dbfa39f5a9729e3e66e5447038dd2b3d7f659f0
+  rule_id: RP1
+  file: guides/performance/defer-rendering-heavy-content.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:0f41db51c156bb54b056ebc790be54f6177634c1068dacdcaaffc96a2b4e3e0e
+  rule_id: RP1
+  file: guides/performance/defer-rendering-heavy-content.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:38f78b772ee91a2cf228d2e8b3669052dfebece4f178a3395bb1c7abc9ad4d7a
+  rule_id: RP1
+  file: guides/performance/large-scene-rendering.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:684f311defd52284fccd464ce92a4c226f7975d03df07e1611e179f7eb112492
+  rule_id: RP1
+  file: guides/performance/schedule-tasks-by-priority.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:df456ac2df4689d57326284fcfedade42b9bbc3100d79d7df59e2e7b3b785124
+  rule_id: RP1
+  file: guides/security/client-side-encryption.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b5e67fc3d2537e4d2ec9ade32dfd16b5ad18b4b4f11789533c2e1b5f4ee094af
+  rule_id: RP1
+  file: guides/security/digital-signatures.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6ea510217c1d4e1a1e4bdaa87535d5f19ca7398af2778339754b147750c7c835
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c5fff85b2ada9ae884ee5c12e95adf8d50c3f08d7205ef1aef705b2bf4e5f67d
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d643455cdb62d27f212b5ae2318db908d379208ace386c6d62a76f969548bafa
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d76c6bd6a776b8904558fe999de78151131230db90e0c3a91be0d890b6f29e86
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ba902ed3f55badc92bdb684c5e50b3cbbc73e0619fd11a686806716d0bf54c95
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e0e6346cc874a4e57f9d96bdb83e1f71391ff4084c1a5e596e3dffb065c14ae9
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:efaed7d446aebe5a7a57aa69c9f77930c216da6d8a768bdb402542a783079bed
+  rule_id: RP1
+  file: guides/security/passkeys.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:877198f8a73e1d93387b2ccabbbd92064ce73921b90ece3d05b256ba19fb0d1f
+  rule_id: RP1
+  file: guides/security/quick-sign-ins.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ccd6dbf51da75c25ca3a939e53727de9caec8344404434da5c794db1b8728aa0
+  rule_id: RP1
+  file: guides/security/quick-sign-ins.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:570140eaa367fdf6a989861306003c6e7f295a50533002a896a328bd8e0499f7
+  rule_id: RP1
+  file: guides/security/secure-external-subresources.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:aab30244d7229cf6ed6a7aa32013f2a531dbfd0d9e43c9aa9f9f8b2f8bd3c9e3
+  rule_id: RP1
+  file: guides/security/security.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:16293ded8c647ae0b85ade71a5c9ced7ddc62c9eeea97bc6437180dbf3164cb8
+  rule_id: RP1
+  file: guides/security/security.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b76d6b843c05c8a814cb06efa6f69e103a016301bd408c69791a7eb5aed28f38
+  rule_id: RP1
+  file: guides/security/security.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:62702195cb4d26a0891a2d6f9b5807254f5ef17463c5ce41380d0dfa4abdb358
+  rule_id: RP1
+  file: guides/security/security.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4a46f80726b94d3d9836b57daf992ea8b3380751f8dd6ca03a07bde46b602b83
+  rule_id: RP1
+  file: guides/security/security.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:abeac972dcd3e7acab91e3b8af07ef2a775c0bf900669bc9ab7164d94f2967f7
+  rule_id: RP1
+  file: guides/security/trusted-types.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:39c01803d62b7ea8d12d5bee5dfd497023d722a99e287c468b89547252620ffa
+  rule_id: RP1
+  file: guides/security/trusted-types.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6146c61661fb7ea1c174d26f953119bce91415914cee3777859b2c2a1903cad5
+  rule_id: RP1
+  file: guides/ui-atoms/component-specific-light-dark-theme.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:7ced51fe5f5ad6e391f3c20e4c498126a98eab22faf87e9acbd0e83b326c23f9
+  rule_id: RP1
+  file: guides/ui-atoms/icons.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8fd9f4eceba2a68922687b6e42ef71f8f45e1f75e3e216e8ae1c26e4bafdc94c
+  rule_id: RP1
+  file: guides/ui-atoms/position-aware-tooltips.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f7bc2c59701b85d34c4dc7dde15f4ea1c294c3398814f22daa4907281d89f3e6
+  rule_id: RP1
+  file: guides/ui-atoms/responsive-table.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b96f6215134e92504dcf089a76f849877138d9e94d49b939ae505172d9495437
+  rule_id: RP1
+  file: guides/ui-atoms/single-line-overflow.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d121f3f7ec1aa8bf9f9b78d5e2b06728afd1f2dc3a3641bfae99f6c344471087
+  rule_id: RP1
+  file: guides/ui-atoms/viewport-aware-dropdowns.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:5c05e1e891de329cad6713fde56886b645e301c98d9005e83832375f7e404d16
+  rule_id: RP1
+  file: guides/ui-behaviors/drag-and-drop.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f87765314b9430f7538380bee1b14a94a5df130a3b563e07d19863cdf1bccf64
+  rule_id: RP1
+  file: guides/ui-behaviors/drag.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:eff2a85847e72c245b9f8c811359a95586755d2bbf3c5a73ae6f777615e62c3f
+  rule_id: RP1
+  file: guides/ui-behaviors/dynamic-sort.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f5070d7514ad787c1b9354c29dbc73aeb7ffd349f040b0e02034bc144bb49515
+  rule_id: RP1
+  file: guides/ui-behaviors/motion.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:75de1dc389d23607c9cdda12e1c6706689eea5e43484c01bfa296750f30c1e0e
+  rule_id: RP1
+  file: guides/ui-behaviors/search-hidden-content.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4254b0c886cd10763e99d3eb56f534ff0ffa9fe5e10fb805016ca801aa3423c1
+  rule_id: RP1
+  file: guides/ui-behaviors/search-hidden-content.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:038d84dfca811dcec7366502607dea6e35abd06b10e6059d64ec0f3494fc647b
+  rule_id: RP1
+  file: guides/ui-behaviors/sortable-table.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:5a0f572e55ef21e6f88db66d9de1cf91b58f14a5e283fb620667818a965301f0
+  rule_id: RP1
+  file: guides/ui-behaviors/sortable-table.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c85a63154a42fae26013f50fd43865d282356cf2f71fd059b59997bc2c9b8bf3
+  rule_id: RP1
+  file: guides/ui-behaviors/sortable-table.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b0a9abc63d643fb5ad53a3cfcd0c27b7a7a9105c09831ead777dda9468d7360e
+  rule_id: RP1
+  file: guides/ui-behaviors/sortable-table.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:a291dcbac4f7f75c668d424fd4d5fab59b6375a0744377425d8cf80dc32a1b79
+  rule_id: RP1
+  file: guides/ui-behaviors/sortable-table.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:0a7a4faa90540ec9024c7f342d1b9143634a98de143f6500b051d2b6ca70e3e8
+  rule_id: RP1
+  file: guides/ui-behaviors/spatial-navigation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c4721b7345b0957c303955a416f16bb4537958617324bc7ab8aca77f6bcfd0f2
+  rule_id: RP1
+  file: guides/ui-behaviors/spatial-navigation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:092c029252b2a11025be4367b60b8fc39dbea9d0078f4b7aa69ed719c52683b1
+  rule_id: RP1
+  file: guides/ui-behaviors/swipe-to-remove.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:849bea776f7a9de35dd2b1817cff8da2773db3bd0aad9ce437c05922764d5a29
+  rule_id: RP1
+  file: guides/ui-behaviors/swipe-to-reveal.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4a99ed2ac08fcf0da4f2010df2d75b12e1cc5a1c1e9cc038b632051230ee14cd
+  rule_id: RP1
+  file: guides/ui-behaviors/swipe-to-reveal.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:52d0059479ac0ad1290b2705c2e3aff7c93f8dc060bd291bb8899466e518f5fb
+  rule_id: RP1
+  file: guides/ui-components/accordion.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:bbecccd913ce303df9a2c91a00b14dd647f0c7d8b77902cc5a635f178a95c778
+  rule_id: RP1
+  file: guides/ui-components/accordion.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:fe77ba2791079320afd0cf57f3415b725f9d25462cd191420fc6e793639db3f5
+  rule_id: RP1
+  file: guides/ui-components/accordion.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8a929062b4bc66dd49f549539089f6175bce211edbb87c401ec0c3179e17d3d2
+  rule_id: RP1
+  file: guides/ui-components/accordion.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:869ba1c9e0e80fd1e0765bd33a0974f9d01bbb670d90657e0029879ba94b75ef
+  rule_id: RP1
+  file: guides/ui-components/accordion.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:cb2c1ce556cdaa4c8ce39e6aaf2149077c30e2656923563b84ae2c3da498b106
+  rule_id: RP1
+  file: guides/ui-components/app-menus.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:42334fb355d009ec42553cfb64f680788ef12398f46272ff4b22101c46d93f95
+  rule_id: RP1
+  file: guides/ui-components/breadcrumbs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:262e05537d269fc91aac847e33de53155cc4dce8c791bf5ad09a0346b1bf6157
+  rule_id: RP1
+  file: guides/ui-components/breadcrumbs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f6b444e88c4385eec419fb16fc80a8bfe46771389c88e766fe893e8ef037fea7
+  rule_id: RP1
+  file: guides/ui-components/breadcrumbs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:baeb5220c9b261bce3a3d22ecd613019488172cef1f279ab092e4046d9841d81
+  rule_id: RP1
+  file: guides/ui-components/breadcrumbs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:116c61ee48ec2bb11e6dc58d93c259865452892c1c6e23bbf7e2f09ad4d87c3e
+  rule_id: RP1
+  file: guides/ui-components/breadcrumbs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:1851c7212c9745a646d8f9670f33b5a76ee9e5563704403260b757f2dafe078f
+  rule_id: RP1
+  file: guides/ui-components/card.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e3c771cb2b3333a14a15c9577e82685c73c93e2409b32c38e32d71dfb1230877
+  rule_id: RP1
+  file: guides/ui-components/card.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:68017bc7a204301a7c7272921e88334e1841eb62f89264b81b8fd73884884384
+  rule_id: RP1
+  file: guides/ui-components/carousel.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e006e5a551dcb833a21c2745fd3d91c647fa2d40b769a563b59bd417083e8a48
+  rule_id: RP1
+  file: guides/ui-components/carousel.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:edae9ea883e29447b8e6b987d2538ab694a92d7df9d4df62ce3be8e7fa47b8b6
+  rule_id: RP1
+  file: guides/ui-components/carousel.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:dd7bd6cfa9cd0ea831665d4662bfb84fb9724c2105f60aab40d36cd24f5a2d75
+  rule_id: RP1
+  file: guides/ui-components/carousel.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:92c17af793e50103d6997772399a0a9be60e33f68f2d10b3a548bdbbdbbdd81e
+  rule_id: RP1
+  file: guides/ui-components/context-menu.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:2aff4760ed1bfba10e507bb1a2c25cc6a19a53146d2a8ee1f0b7d7cff184dbc8
+  rule_id: RP1
+  file: guides/ui-components/copy-button.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8a0c16b111024ed6e102fc04f15147235155a563350b366f7f9b9aa225c00397
+  rule_id: RP1
+  file: guides/ui-components/dark-mode-toggle.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:78524c1e322774acf27cfd922bb497fce87d3750745d8c058ec315eda7cc7289
+  rule_id: RP1
+  file: guides/ui-components/dark-mode-toggle.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:a6f9c51f1361928c503395302d74af119f6338dd9479609915524c6f7097e6f3
+  rule_id: RP1
+  file: guides/ui-components/dark-mode-toggle.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:8a861fb94862f3f5eceb81711c37f3af0ab3e22f47c91874de2799780d54d31a
+  rule_id: RP1
+  file: guides/ui-components/dialog.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:80bd3cfbafc6ab428f1318a91439e3fe4901842b4619015fac80a346769ca381
+  rule_id: RP1
+  file: guides/ui-components/dialog.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:392fa48381945959ebeebd0a0ca5d3d1d83218b587b180cbd3fac71ac52a49f5
+  rule_id: RP1
+  file: guides/ui-components/dialog.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:dd927bac125fdfc361051f03683761fc8ca5781c2f6c823d18bdeb5df5a3498a
+  rule_id: RP1
+  file: guides/ui-components/dialog.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:76c719a944c272e7d4d07d10f3f6edf0ab4c7d7b55b8c10ec1423a0f2319d9c8
+  rule_id: RP1
+  file: guides/ui-components/hovercard.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:c0c9d08e3225175aaee2f25f6e0e50a4ef72cb1fe4f014c60127499e85af1994
+  rule_id: RP1
+  file: guides/ui-components/hovercard.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ab643b9146d0e78d229f94f443b2621d8da6d0e0165ca2838212a095df2e02a7
+  rule_id: RP1
+  file: guides/ui-components/menu.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:554e1b67914376d4a05ff2e36f0747d77cf0c16341c93c56e62579f834ce272a
+  rule_id: RP1
+  file: guides/ui-components/menu.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e79a358c9bf7cfbbfa5be773568863fde78e9f5d0d5f42f51700857986c36625
+  rule_id: RP1
+  file: guides/ui-components/menu.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:51ef8c8cabad03f1e0f6e135e02f4894eee5f8034b5395e6ca28533ff4829642
+  rule_id: RP1
+  file: guides/ui-components/menu.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:9ea999c33c6bfdccfb5983d3c3ab52e86d3556546f67b486e983001187d91caf
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6097bf00bdf99ab8d7331851cf75a4f57fd6a6f57a85860a13afb3415b5624eb
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f23f489f99f9feba6706f5e171269d094256b67deb4095ad90efbef739cf8849
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:901e76c6875bb34c89a40dcdd4dcb5715808d07e8830e0147b6bfd0075f55ead
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f1559513c9cc55342ccfcd3d6c3740ad78472b360cdc3066d171c376f5bdfc95
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:cd0fdae2e6babd6eb7aff0614d3fc7923f8198df5bf8c94abb182f6fc9501d12
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:3ea8c5bec598ffd09cfa121a4df1e3836b9c6c17e81c56d97bfb2a484a4558fd
+  rule_id: RP1
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:7e87dae2f3afe76c3213cfe580e5f8158a27059cb25f27fbc8cf51ebca2a241f
+  rule_id: RP1
+  file: guides/ui-components/navigation-drawer.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:bf5f153a8010bb4cbf22145d391f8692983d2105595b727893ed9e21ee9ac670
+  rule_id: RP1
+  file: guides/ui-components/progress-ring.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ff48371bb7e4673969e34014138b73c77f5e113b913ef43a6bd67812c234828b
+  rule_id: RP1
+  file: guides/ui-components/progress.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:1a32deda5b6a4cf8a8e12847d998236f7c9ddf37da976f4147759a6e834d29b0
+  rule_id: RP1
+  file: guides/ui-components/progress.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:2ac2960dda407dcd9fb0add8134d37180fc999c59733ba11384b0d1742dd474c
+  rule_id: RP1
+  file: guides/ui-components/skeleton.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:149e8a6bf1b69e898cfa4b18b36f13002a6a7238c9187339d77df38ca2415c3d
+  rule_id: RP1
+  file: guides/ui-components/spinner.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:20fedbee4e99d9892965e095fa52b3ada0228e94049f05ed22f94aa59f8e5119
+  rule_id: RP1
+  file: guides/ui-components/tabs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:be077d7ff2ac665ecd42d62a775e9f8a324f8144676672fdf8460ca564b03d24
+  rule_id: RP1
+  file: guides/ui-components/tabs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e7113d3e4d39f830e5e08f9c9db482cee4cbf99b7c2faafed322699d64b29558
+  rule_id: RP1
+  file: guides/ui-components/tabs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:45c5687084e9d52db0d552af5e61462f58106962cb927a42a60db0c0a9aecd09
+  rule_id: RP1
+  file: guides/ui-components/tabs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:2177e0d74a3f79a021a041a87967f5927ebf5fcb5ed543f35b9bfc6d5b99b5ea
+  rule_id: RP1
+  file: guides/ui-components/tabs.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:3a325730b64ac0702479314c7f8aa8fe0afc57e84078a55569edb14b2a9cc9b7
+  rule_id: RP1
+  file: guides/ui-components/toolbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:34c117076f7cf3095f831cf5f876f8c057d07bed305074b2d70a5ed821d1d788
+  rule_id: RP1
+  file: guides/ui-components/toolbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:de997379ddc55d7d564fcb0634c8c45933627ce170f189790adb289b3b937504
+  rule_id: RP1
+  file: guides/ui-components/toolbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:43ece97e246b93f96acc75b1e28d6fa8fb33666ac325a65ac4dab90354fee21e
+  rule_id: RP1
+  file: guides/ui-components/toolbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:99cf9342a89e1df79fcc5ba11b908e85f1fe256407199c34da8bf34ee3ea6c4b
+  rule_id: RP1
+  file: guides/user-experience/content-first-noise-reduction.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:62ca50b04cec29c905b5857ee9713341c87a8bab559b6e96ed948585909f5788
+  rule_id: RP1
+  file: guides/user-experience/content-first-noise-reduction.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d7a2f1e9e479461fcfdf5fc615f53445fcfe2b287bc0297cca64af8fa2d28ced
+  rule_id: RP1
+  file: guides/user-experience/content-first-noise-reduction.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b962431a4e1751d637e4be58768b9b427f7d4c23831372bd0ef935a3825525a6
+  rule_id: RP1
+  file: guides/user-experience/content-first-noise-reduction.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:92c12f811a3ce423382326accef5fc66bb0135fc7d68d142922af58676c20b20
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:db6adeed63b7db7c637efc4f931642f2316f3fdd3396231a44276970fdd71c6f
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:0aba84623945226a0639116752c9d54a98c2736c02d83ae2b333409e9a8911d3
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:add0cd284e41548458290b3e99def8ea9fa6225c84542a935d776f4872f3a72f
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:28473bab6f1e8d4b307a747af0afa9e3fee89d2c9d0cf2116d11d3a99ed85538
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:fa69960016a8cd8ea124fa6addfe6f243ab1a66cbf489ccd9156b05316b4c657
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:abd2cc189fddefac0a47e9f13ae59771b33c188e18c7b6c6909f62844c133dbf
+  rule_id: RP1
+  file: guides/user-experience/form-factor-adaptation.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d432f23510d77a4a51bd2b698cd1c163f3e8866b0864d9ea4fc817f4b3dd0ae5
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:ecae3e5258e00d3ff1f473c5473b3435c2482b4eb6ba7a1dcd2f6edb8581fe60
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:60eedd55441ec26016cce405d883a1fdbfa1602af66cb53103bec50255b9b071
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:72e374149ff24312d1ba62fc0279635657ad5dfa0e004ee8f4aa6a4fa70512ed
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:75aec8b82da3ea5e2fbc9a916fed9c108cb6297950ea7a6e1db00812aefb8b18
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:895941f77fcd6634ec4621c1c8a9234498ddbe2362c1f1a0a563a8b20542c207
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:570547dd6bbd4b15927f2384fe037f5a00278dd93eec140c69f4f2ad7c14e184
+  rule_id: RP1
+  file: guides/user-experience/natural-interactions.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:4ca4e2adb168b4fce5db6c4a9ebe0534c73092a6af0c766bcddd657c2029452e
+  rule_id: RP1
+  file: guides/visual-design/browser-ui-theming.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:00390a325ef30ca369c9cb319de2b6edf9db96df3cedbb9610ac6117dd1149cb
+  rule_id: RP1
+  file: guides/visual-design/color.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:b7880aab1223302bd9f309ee98f233b5e1545c796f4b6cfe5975cf26702bf6b9
+  rule_id: RP1
+  file: guides/visual-design/custom-text-decorations.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:624049b875896c6d81118de0232b2b82b6189173dd04706469339eb78392d819
+  rule_id: RP1
+  file: guides/visual-design/dark-mode.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:32eca45755bd7bb3102276be740f014881beead870570aa6b3ce9f61fefcf7fe
+  rule_id: RP1
+  file: guides/visual-design/dark-mode.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e4ebb8c623a289afeb7821ce87c11490ba20875361708a6efc6a9dc41fc5e0d9
+  rule_id: RP1
+  file: guides/visual-design/element-shape.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:cbe0f32c6b77418ae1f1a590636da1e7b3bb2ed86bb5f9edd2a76ba8f69a25dc
+  rule_id: RP1
+  file: guides/visual-design/equal-width-text-lines.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:57e0c02b7d5b564d770ddab937d39f2a752f88bc5331a5c730226b5ba6259f1e
+  rule_id: RP1
+  file: guides/visual-design/equal-width-text-lines.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e17ced7a2a66d9a1a3e67eeaf7859aacfa48250c1c602524468a923e7defd909
+  rule_id: RP1
+  file: guides/visual-design/teaser.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:dd732704a8ac8210a7dc3aa9ec0199789173cf13897b8ef1dee9a40869bf1f10
+  rule_id: RP1
+  file: guides/visual-design/teaser.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:782c9b747a04d749dcbe3d76fa07d012a0a1780602e811d6a119bbd35cb1ec74
+  rule_id: RP1
+  file: guides/visual-design/visual-effects.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f9e3fd8a24c1e9ee40bdfde1ad4b7ace503ad30f1a911a0178435b34e9094006
+  rule_id: AR2
+  file: guides/wasm/cpp-on-the-web.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e62ed803ad0973e18d93d81fbc8045f113864bfafa27836947ffe282d1db38e8
+  rule_id: AR3
+  file: guides/webmcp/webmcp.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f426d5dfacf2e31f643f31a049abaa120c8f25aa3a295b75432c5ae124a4d574
+  rule_id: E1
+  file: guides/js/js.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:1470b78e3384d25c9a6e1130094a5237a095202f4969cec3f341f6a49efa74c0
+  rule_id: E1
+  file: guides/security/restrict-outbound-connections.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:040dc1b1a114ea44835dcf07db0ffe05d933e765b13fe5174b2c76ddad3801ef
+  rule_id: E1
+  file: guides/security/restrict-outbound-connections.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:1ef428b268dd165aa27e0fe21929ea73fb3830a01bb7840a6387633d943c0c16
+  rule_id: EA2
+  file: guides/ui-behaviors/search-hidden-content.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:9d8ceb4b071b26c3cc3c5df969ddd13a1f1ccd68337b77768b4e93d00eee5ad6
+  rule_id: EA2
+  file: guides/ui-behaviors/swipe-to-remove.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:f96bcf687a75c930ac1a7224ca42196a70d41d1a58829843e2e9037729c4cb81
+  rule_id: EA2
+  file: guides/ui-components/toolbar.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:6d18c8cc31bbe8019c096d1452e924905c8447db2ee94f2c81d346380447b9b4
+  rule_id: MP3
+  file: guides/css/calculate-with-intrinsic-sizes.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:e2cd0b7153910bb422ef0e52beeec2f2571524a83f8e73f1ee592c10fd13a586
+  rule_id: MP2
+  file: guides/forms/autofill-sign-in-form.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:3cd2629836da5f4e40ee2e8f59094eacaa365af6bdef9818618619026968356c
+  rule_id: MP2
+  file: guides/forms/autofill-sign-in-form.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:dab9c4395bf99dd4fb9cc9e89ef2f0b6bbbd37cd53a4c4a82943e8215ac0f7a4
+  rule_id: MP2
+  file: guides/forms/autofill-sign-up-form.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:da504452f8f5c80e47e4453bcdb8464cec93b0d2613b234082caf78220618cff
+  rule_id: MP2
+  file: guides/forms/autofill-sign-up-form.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:806f72a215f35da75aa32449ad51254d88e5652f208bd6aa5a0454222c80d1a3
+  rule_id: OH3
+  file: guides/ui-components/navbar.md
+  reason: Accepted finding (auto-generated baseline)

@@ -1,0 +1,18 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.14.0
+rules: []
+fingerprints:
+- hash: sha256:7850649f7ecf29657c4a2363bfefcf23e6bda5f5d8d0eb968bc082d599f592b2
+  rule_id: AR2
+  file: SKILL.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:423d9cd54945c4812ee6b94f77aeceaede392250b0ae594bb9a9a1c07fbefdcc
+  rule_id: PE3
+  file: references/secrets-store/api.md
+  reason: Accepted finding (auto-generated baseline)
+- hash: sha256:d48e69602998a6b4e63cf353893475831951b06f99b92ecd3a976338884126b9
+  rule_id: RA2
+  file: references/containers/patterns.md
+  reason: Accepted finding (auto-generated baseline)

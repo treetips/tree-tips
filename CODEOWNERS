@@ -1,0 +1,8 @@
+# セキュリティゲートとスキル定義の変更はオーナーレビューを必須にする
+.github/workflows/security.yml @treetips
+.github/workflows/zap.yml @treetips
+.github/workflows/skills-security.yml @treetips
+scripts/check-skills.sh @treetips
+tools/skillspector.sh @treetips
+tools/skillspector/ @treetips
+.opencode/skills/ @treetips

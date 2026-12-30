@@ -71,4 +71,26 @@ describe("記事データ", () => {
 			expect(article.bodyHtml).not.toContain("onclick");
 		}
 	});
+	it("削除したページがデータに含まれていない", () => {
+		for (const path of [
+			"/inquiry/",
+			"/ranking/",
+			"/livedemo/",
+			"/webtool/geocoding/",
+			"/webtool/prot_by_coordinate/",
+			"/webtool/get_hatebu_count/",
+		]) {
+			expect(getArticleByPath(path)).toBeUndefined();
+		}
+	});
+	it("本文に中身の無い要素や削除ページへのリンクが残っていない", () => {
+		for (const article of ARTICLES) {
+			expect(article.bodyHtml).not.toMatch(/<article[^>]*>\s*<\/article>/);
+			expect(article.bodyHtml).not.toContain(
+				'href="/webtool/prot_by_coordinate/"',
+			);
+			expect(article.bodyHtml).not.toContain('href="/webtool/geocoding/"');
+			expect(article.bodyHtml).not.toContain('href="/ranking/');
+		}
+	});
 });

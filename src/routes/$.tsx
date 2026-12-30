@@ -158,14 +158,6 @@ function ArticlePage({ article }: { article: Article }) {
 					{article.date.slice(0, 10)}
 				</time>
 			</p>
-			{article.notice && (
-				<p
-					role="note"
-					className="mt-6 rounded-xl border border-kumo-line bg-kumo-tint px-4 py-3 text-sm leading-relaxed"
-				>
-					{article.notice}
-				</p>
-			)}
 			<ArticleBody bodyHtml={article.bodyHtml} />
 			{related.length > 0 && (
 				<section className="mt-12 border-t border-kumo-line pt-6">

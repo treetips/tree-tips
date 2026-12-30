@@ -143,9 +143,8 @@ jobs:
 
       - name: Build
         env:
-          # 本番ビルドでのみGAを有効化する（プレビュー・ローカルでは計測しない）。
-          # 計測IDを設定する場合はここに VITE_GA_MEASUREMENT_ID を指定する。
-          VITE_GA_MEASUREMENT_ID: ""
+          # 本番ビルドでのみGoogleタグマネージャを有効化する（プレビュー・ローカルでは計測しない）。
+          VITE_GTM_ID: GTM-PD5DG5TK
         run: mise exec -- pnpm run build
 
       - name: Deploy production

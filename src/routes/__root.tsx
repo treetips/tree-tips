@@ -60,8 +60,7 @@ function getThemeSnapshot(): Theme {
 	return saved && isTheme(saved) ? saved : "system";
 }
 
-const GA_MEASUREMENT_ID: string | undefined = import.meta.env
-	.VITE_GA_MEASUREMENT_ID;
+const GTM_ID: string | undefined = import.meta.env.VITE_GTM_ID;
 
 declare global {
 	interface Window {
@@ -106,14 +105,14 @@ export const Route = createRootRoute({
 		],
 		scripts: [
 			{ children: THEME_SCRIPT },
-			...(GA_MEASUREMENT_ID
+			...(GTM_ID
 				? [
 						{
-							src: `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`,
+							src: `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`,
 							async: true,
 						},
 						{
-							children: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: false });`,
+							children: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
 						},
 					]
 				: []),

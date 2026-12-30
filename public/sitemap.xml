@@ -380,16 +380,4 @@
     <loc>https://tree-tips.treeregist.workers.dev/webtool/encode_decode/</loc>
     <lastmod>2013-01-01</lastmod>
   </url>
-  <url>
-    <loc>https://tree-tips.treeregist.workers.dev/webtool/geocoding/</loc>
-    <lastmod>2013-01-01</lastmod>
-  </url>
-  <url>
-    <loc>https://tree-tips.treeregist.workers.dev/webtool/get_hatebu_count/</loc>
-    <lastmod>2013-11-20</lastmod>
-  </url>
-  <url>
-    <loc>https://tree-tips.treeregist.workers.dev/webtool/prot_by_coordinate/</loc>
-    <lastmod>2013-03-08</lastmod>
-  </url>
 </urlset>

@@ -42,7 +42,7 @@
   - 広告（Google AdSense・Amazon・楽天・ninja）
   - お問い合わせページ（旧Google App Engineのメール送信）
   - Live Demoのページ
-  - ジオコーディングと地図プロット（Google Maps APIキーが必要なため。案内文を表示します）
+  - ジオコーディングと地図プロット、はてなブックマーク数取得ツール（Google Maps APIキー・XML-RPC APIが必要なため。ページも載せていません）
   - Disqus・zenback・SNS共有ボタン・サイト内検索（Googleサイト検索）
 - 次のツールはブラウザ内で動作する形で再実装しています。
   - 文字コードの一括エンコード・デコード（SHIFT_JIS / EUC-JP / UTF-8 / Base64 / SHA1 / MD5）

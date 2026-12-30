@@ -25,7 +25,6 @@ export type Article = {
 	groupCd: number | null;
 	kind: string;
 	bodyHtml: string;
-	notice: string | null;
 };
 
 /**

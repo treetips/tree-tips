@@ -22,13 +22,6 @@ from pathlib import Path
 WAR = Path("war")
 SRC_DIR = Path("src/tips/tree")
 
-# 旧アプリの動的機能のうち新アプリへ移行しないページ（パス -> 画面に表示する注意書き）
-DROPPED_TOOL_NOTICES = {
-    "/webtool/geocoding/": "このツールは旧Google App Engineのサーバー側でジオコーディングを行っていました。新サイトでは提供していません。現在のジオコーディングツールは tree-maps をご利用ください。",
-    "/webtool/prot_by_coordinate/": "このツールはGoogle Maps APIを使う機能でした（APIキーが必要なため）。新サイトでは提供していません。地図へのプロットは tree-maps をご利用ください。",
-    "/webtool/get_hatebu_count/": "このツールははてなブックマークのXML-RPC APIから件数を取得する機能でした。新サイトでは提供していません。",
-}
-
 # 新サイトに載せないページとカテゴリ（カテゴリCDは Menu1 のもの）
 EXCLUDE_PATHS = {
     "/inquiry/",
@@ -37,6 +30,10 @@ EXCLUDE_PATHS = {
     "/ranking/hatena/",
     "/livedemo/",
     "/livedemo/google/webstarterkit/",
+    # ツール自体を移行しなかったWEB TOOL（案内文だけが残るためページごと載せない）
+    "/webtool/geocoding/",
+    "/webtool/prot_by_coordinate/",
+    "/webtool/get_hatebu_count/",
 }
 EXCLUDED_CATEGORY_CDS = {15, 16}  # ランキング / Live Demo
 
@@ -427,6 +424,12 @@ def clean_html(html: str, path: str) -> str:
         return tag[:-1] + ' rel="noopener noreferrer">'
 
     html = re.sub(r'<a\b[^>]*target="_blank"[^>]*>', blank_repl, html)
+    # 中身の無い要素（include除去後に残る空の器など）を除去する
+    for _ in range(5):
+        cleaned = re.sub(r"<(article|div|p|li|ul|ol|span)\b[^>]*>\s*</\1>", "", html, flags=re.I)
+        if cleaned == html:
+            break
+        html = cleaned
     return html
 
 
@@ -506,19 +509,20 @@ def main() -> int:
             body += f"\n<!--TOOL:{marker}-->\n"
         elif marker:
             body = re.sub(r"<form\b[^>]*>.*?</form\s*>", f"<!--TOOL:{marker}-->", body, flags=re.S | re.I)
-        elif path in DROPPED_TOOL_NOTICES:
-            # フォームやタブ等の操作UIを本文から切り捨てる
-            for sep in ("<form", '<ul class="nav', "<table"):
-                idx = body.find(sep)
-                if idx != -1:
-                    body = body[:idx]
-                    break
         if path == "/profile/":
             # 簡単な経歴 の節は載せない
             career = re.search(r'<div class="page-header contents_title">\s*<h4>簡単な経歴</h4>', body)
             if career:
                 body = body[: career.start()] + "\n</article>\n"
         body = clean_html(body, path)
+        # 載せないページへのリンクを含む段落は本文から除く
+        for ex in EXCLUDE_PATHS:
+            body = re.sub(
+                r'<p[^>]*>(?:(?!</p>).)*href="' + re.escape(ex) + r'"(?:(?!</p>).)*</p>',
+                "",
+                body,
+                flags=re.S,
+            )
         body = re.sub(r"\n{3,}", "\n\n", body).strip()
         # パスは正規化しない (旧URLを維持する)。末尾スラッシュも旧URLどおり。
         category_cd = entry["categoryCd"]
@@ -538,7 +542,6 @@ def main() -> int:
                 "groupCd": group["cd"] if group else None,
                 "kind": kind,
                 "bodyHtml": body,
-                "notice": DROPPED_TOOL_NOTICES.get(path),
             }
         )
 

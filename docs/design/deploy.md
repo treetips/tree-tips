@@ -12,7 +12,7 @@
 - PRを作成するとプレビューをデプロイし、URLをPRにコメントします。
 - PRをマージして `main` へpushされると本番へデプロイします。
 - 検査は `ci.yml`（lint・型チェック・テスト・ビルド）と `markdown.yml`（rumdl）で行います。
-- Googleアナリティクスは本番ビルドでのみ有効化します（`VITE_GA_MEASUREMENT_ID` を設定したビルド。プレビューとローカルでは計測しません）。旧アプリのUA計測は廃止済みのため、新しい計測IDを設定するまで計測しません。
+- Googleタグマネージャは本番ビルドでのみ有効化します（`VITE_GTM_ID` を設定したビルド。プレビューとローカルでは計測しません）。
 - デプロイにはリポジトリのSecrets `CLOUDFLARE_API_TOKEN` と `CLOUDFLARE_ACCOUNT_ID` が必要です。
   - トークンはCloudflareダッシュボードで「Account > Workers Scripts > 編集」権限を持つカスタムトークンを作成します。
   - アカウントIDはCloudflareダッシュボードのアカウント概要に表示されます。
